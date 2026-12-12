@@ -1,0 +1,28 @@
+{
+  "name": "hangul-explorer",
+  "version": "1.0.0",
+  "description": "한글탐험대 - 5~7세 유아 한글 학습 앱",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "android:sync": "vite build && npx cap sync android",
+    "android:open": "npx cap open android",
+    "apk": "vite build && npx cap sync android && cd android && ./gradlew assembleDebug",
+    "build:pc": "vite build --config vite.single.config.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@fontsource/jua": "^5.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "vite": "^5.4.21",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "type": "module"
+}

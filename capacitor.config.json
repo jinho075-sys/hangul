@@ -1,0 +1,7 @@
+{
+  "appId": "com.hangulexplorer.kids",
+  "appName": "한글탐험대",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false, "captureInput": true, "webContentsDebuggingEnabled": false },
+  "plugins": { "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#FFF1E6", "showSpinner": false } }
+}
